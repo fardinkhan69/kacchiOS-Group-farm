@@ -1,0 +1,15 @@
+# Build artifacts & OS junk
+*.o
+*.d
+*.elf
+.DS_Store
+__pycache__/
+
+# Exclude all Markdown, PDFs, AI/plan docs, website, video, and archives
+*.md
+*.pdf
+*.mp4
+*.zip
+docs/
+tutorial-site/
+video/
